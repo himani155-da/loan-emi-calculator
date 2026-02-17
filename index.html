@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Loan EMI Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="calculator">
+        <h2>Loan EMI Calculator</h2>
+
+        <input type="number" id="amount" placeholder="Loan Amount">
+        <input type="number" id="rate" placeholder="Interest Rate (% per year)">
+        <input type="number" id="years" placeholder="Loan Tenure (Years)">
+
+        <button onclick="calculateEMI()">Calculate EMI</button>
+
+        <h3 id="result"></h3>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
